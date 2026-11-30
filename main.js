@@ -12,7 +12,7 @@
     cliente: 'Thiago',
     // WhatsApp com DDI+DDD, só números (ex.: '5548999999999').
     // Se ficar vazio, o botão abre o Direct do Instagram abaixo.
-    whatsapp: '',
+    whatsapp: '5574999782344',
     instagram: 'oreidalanding'
   };
 
@@ -83,8 +83,8 @@
   document.title = 'Proposta para ' + client + ' · Zarion';
 
   function ctaUrl(planName) {
-    var msg = 'Olá! Sou ' + client + ' e quero fechar a proposta' + (planName ? ' (' + planName + ')' : '') + '.';
-    if (CONFIG.whatsapp) return 'https://wa.me/' + CONFIG.whatsapp.replace(/\D/g, '') + '?text=' + encodeURIComponent(msg);
+    var msg = 'Olá, gostaria de fechar o orçamento da loja de perfumes' + (planName ? ' (' + planName + ')' : '') + '.';
+    if (CONFIG.whatsapp) return 'https://api.whatsapp.com/send?phone=' + CONFIG.whatsapp.replace(/\D/g, '') + '&text=' + encodeURIComponent(msg);
     return 'https://ig.me/m/' + CONFIG.instagram;
   }
   $$('[data-cta]').forEach(function (a) { a.href = ctaUrl(); });
