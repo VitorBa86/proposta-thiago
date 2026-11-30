@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta Comercial · Zarion</title>
+<meta name="description" content="Proposta comercial: loja de perfumaria com checkout via WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/tex-amber.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2314100c%22/%3E%3Cpath d=%22M9 11h14M9 16h14M9 21h14%22 stroke=%22%23e3c48a%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-locked">
+
+<!-- ============ INTRO / CARTA 3D ============ -->
+<div id="intro" class="intro" role="dialog" aria-label="Sua proposta chegou">
+  <div class="intro__bg" aria-hidden="true"></div>
+  <div class="intro__veil" aria-hidden="true"></div>
+  <div class="intro__stage">
+    <div class="letter" id="letter">
+      <div class="letter__sheet letter__sheet--2" aria-hidden="true"></div>
+      <div class="letter__sheet letter__sheet--1" aria-hidden="true"></div>
+      <div class="letter__body">
+        <div class="letter__tex" aria-hidden="true"></div>
+        <div class="letter__glare" aria-hidden="true"></div>
+        <div class="letter__inner">
+          <div class="letter__top">
+            <img src="img/logo-zarion.png" alt="Zarion" class="letter__logo" width="520" height="110">
+            <span class="letter__stamp mono">Nº 2026 · <span data-client-initials>TS</span></span>
+          </div>
+          <p class="letter__hello" data-in>Olá, <strong data-client>Thiago</strong></p>
+          <h1 class="letter__title" data-in>A sua <em>proposta<br>chegou!</em></h1>
+          <p class="letter__sub" data-in>Loja de perfumaria · E-commerce com finalização no WhatsApp</p>
+          <div class="letter__actions" data-in>
+            <button class="btn btn--lime" id="openProposal" data-magnetic>
+              <span class="btn__fill" aria-hidden="true"></span>
+              <span class="btn__label"><span>Visualizar proposta</span></span>
+            </button>
+            <button class="btn-circle btn-circle--lime" id="openProposal2" aria-label="Abrir proposta" data-magnetic tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="intro__hint mono" aria-hidden="true"><span></span>Clique ou role para abrir</p>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="topbar" id="topbar">
+  <span class="mono topbar__tag">Proposta comercial <i>|</i> 2026</span>
+  <a href="#topo" class="topbar__logo" aria-label="Voltar ao topo"><img src="img/logo-zarion.png" alt="Zarion" width="520" height="110"></a>
+  <a href="#investimento" class="topbar__cta" data-scroll>Investimento</a>
+  <span class="topbar__progress" id="progress" aria-hidden="true"></span>
+</header>
+
+<main id="topo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero dark" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="grid-lines" aria-hidden="true"></div>
+    <div class="hero__floats" aria-hidden="true">
+      <figure class="float f1" data-depth="0.9"><img src="img/p-fig.webp" alt=""></figure>
+      <figure class="float f2" data-depth="0.5"><img src="img/p-essence.webp" alt=""></figure>
+      <figure class="float f3" data-depth="1.2"><img src="img/p-caixas.webp" alt=""></figure>
+      <figure class="float f4" data-depth="0.7"><img src="img/p-silhueta.webp" alt=""></figure>
+      <figure class="float f5" data-depth="1"><img src="img/p-dourado.webp" alt=""></figure>
+      <figure class="float f6" data-depth="0.6"><img src="img/p-caixa.webp" alt=""></figure>
+    </div>
+    <div class="hero__content">
+      <span class="pill" data-hero><span class="pill__dot"></span><span>Olá, <span data-client>Thiago</span></span></span>
+      <h2 class="hero__title" data-hero-title>Aqui está a sua proposta <em>detalhada</em></h2>
+      <p class="hero__sub" data-hero>Uma loja de perfumes com cara de grife: catálogo completo, carrinho e checkout que leva cada pedido direto para o seu WhatsApp.</p>
+      <a href="#projeto" class="btn btn--glass" data-hero data-scroll data-magnetic>
+        <span class="btn__fill" aria-hidden="true"></span>
+        <span class="btn__dot" aria-hidden="true"></span>
+        <span class="btn__label"><span>Explorar proposta</span></span>
+      </a>
+    </div>
+    <div class="hero__scroll mono" data-hero aria-hidden="true"><span class="hero__scroll-line"></span>Role para baixo</div>
+  </section>
+
+  <!-- ============ O PROJETO ============ -->
+  <section class="project light" id="projeto">
+    <div class="light__tex" aria-hidden="true"></div>
+    <div class="wrap project__grid">
+      <div class="project__text">
+        <span class="kicker mono project__k" data-reveal>(01) O projeto</span>
+        <h2 class="h-xl project__h" data-split>Uma loja de perfumes que <em>vende pelo WhatsApp</em></h2>
+        <p class="lead" data-reveal>Uma página de vendas no estilo e-commerce, pensada para a perfumaria: o cliente navega pelo catálogo, abre a página de cada perfume, monta o carrinho e finaliza o pedido.</p>
+        <p data-reveal>Ao concluir o checkout, o pedido chega pronto no seu WhatsApp, com os produtos e o total, para você seguir com a <strong>consultoria</strong> e fechar a venda no atendimento humano.</p>
+        <div class="stats stats--4">
+          <div class="stat" data-reveal><span class="stat__n">≈<span data-count="9">0</span></span><span class="stat__l">seções/dobras na página de vendas</span></div>
+          <div class="stat" data-reveal><span class="stat__n"><span data-count="100">0</span></span><span class="stat__l">produtos no catálogo (90 a 100, em média)</span></div>
+          <div class="stat" data-reveal><span class="stat__n"><span data-count="5">0</span><small>dias</small></span><span class="stat__l">úteis de prazo após o material</span></div>
+          <div class="stat" data-reveal><span class="stat__n"><span data-count="100">0</span><small>%</small></span><span class="stat__l">responsivo: celular, tablet e desktop</span></div>
+        </div>
+      </div>
+
+      <!-- Simulação da loja -->
+      <div class="sim" data-reveal>
+        <div class="phone" id="phone" aria-label="Simulação ilustrativa da compra pelo celular" role="img">
+          <div class="phone__notch" aria-hidden="true"></div>
+          <div class="phone__screen">
+            <div class="shop">
+              <div class="shop__bar"><span class="shop__logo">Sua Perfumaria</span><span class="shop__cart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b class="shop__badge" id="simBadge">0</b></span></div>
+              <div class="shop__img"><img src="img/p-essence.webp" alt=""></div>
+              <div class="shop__info">
+                <span class="mono">Eau de Parfum · 100ml</span>
+                <strong>Essence Nº 1</strong>
+                <span class="shop__price">R$ 289,90</span>
+              </div>
+              <div class="shop__btn" id="simAdd">Adicionar ao carrinho</div>
+            </div>
+            <div class="drawer" id="simDrawer">
+              <span class="mono">Seu carrinho</span>
+              <div class="drawer__item"><img src="img/p-essence.webp" alt=""><div><strong>Essence Nº 1</strong><span>1x · 100ml</span></div><b>R$ 289,90</b></div>
+              <div class="drawer__total"><span>Total</span><b>R$ 289,90</b></div>
+              <div class="shop__btn shop__btn--wa" id="simCheckout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>Finalizar no WhatsApp</div>
+            </div>
+            <div class="wa" id="simWa">
+              <div class="wa__bar"><span class="wa__av">T</span><div><strong>Consultoria</strong><span>online</span></div></div>
+              <div class="wa__body">
+                <div class="wa__msg" id="simMsg">Olá! Quero finalizar meu pedido:<br><b>1x Essence Nº 1 (100ml)</b><br>Total: <b>R$ 289,90</b></div>
+                <div class="wa__msg wa__msg--in" id="simReply">Perfeito! Vou te ajudar a concluir 😊</div>
+              </div>
+            </div>
+            <div class="tap" id="simTap" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="sim__cap mono">Simulação ilustrativa do fluxo de compra</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FLUXO DE COMPRA ============ -->
+  <section class="process dark" id="fluxo">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="center-head">
+        <span class="pill pill--soft" data-reveal><span class="pill__dot"></span>Como a compra acontece</span>
+        <h2 class="h-xl" data-split>Da vitrine à <em>conversa que vende</em></h2>
+        <p class="muted" data-reveal>Uma jornada simples para o cliente e um pedido organizado para você.</p>
+      </div>
+      <div class="flow">
+        <span class="flow__line" aria-hidden="true"><span class="flow__fill" id="flowFill"></span></span>
+        <ol class="flow__list">
+          <li class="flow__step" data-flow><span class="flow__ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="mono">01</span><h3>Vitrine</h3><p>Catálogo com os 90 a 100 perfumes organizados.</p></li>
+          <li class="flow__step" data-flow><span class="flow__ic"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="M9 12h6"/></svg></span><span class="mono">02</span><h3>Página do perfume</h3><p>Página individual com fotos, notas e detalhes.</p></li>
+          <li class="flow__step" data-flow><span class="flow__ic"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span><span class="mono">03</span><h3>Carrinho</h3><p>O cliente reúne os perfumes que deseja.</p></li>
+          <li class="flow__step" data-flow><span class="flow__ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="mono">04</span><h3>Checkout</h3><p>Dados do pedido preenchidos de forma rápida.</p></li>
+          <li class="flow__step flow__step--wa" data-flow><span class="flow__ic"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 10c.5 2 2 3.5 5 4.5"/></svg></span><span class="mono">05</span><h3>WhatsApp</h3><p>O pedido chega pronto para a sua consultoria.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__row" data-marquee="-1">
+        <span>Amadeirados</span><span>Florais</span><span>Cítricos</span><span>Orientais</span><span>Árabes</span><span>Importados</span><span>Nacionais</span><span>Decants</span><span>Kits presenteáveis</span>
+      </div>
+      <div class="marquee__row marquee__row--alt" data-marquee="1">
+        <span>Página individual</span><span>Carrinho</span><span>Checkout</span><span>WhatsApp</span><span>Pixel instalado</span><span>WordPress</span><span>Backup</span><span>Velocidade</span><span>Copy estratégica</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INCLUSO ============ -->
+  <section class="services dark" id="incluso">
+    <div class="hero__bg hero__bg--soft" aria-hidden="true"></div>
+    <div class="wrap services__grid">
+      <div class="services__head">
+        <span class="kicker mono" data-reveal>(02) O que está incluso</span>
+        <h2 class="h-xl" data-split>Tudo pronto para <em>vender no ar</em></h2>
+        <p class="muted" data-reveal>Você envia o material e nós cuidamos do design, do texto, da tecnologia e da publicação.</p>
+        <figure class="services__shot" data-reveal>
+          <img src="img/p-loja-dark.webp" alt="Referência de loja de perfumes em tema escuro" loading="lazy">
+        </figure>
+      </div>
+      <ul class="svc-list">
+        <li class="svc" data-svc><span class="mono">(01)</span><span class="svc__t">Design exclusivo e estratégico<small>Layout único, pensado para o seu público e para conversão.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(02)</span><span class="svc__t">Copy / texto da página<small>Textos persuasivos para cada seção e chamada.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(03)</span><span class="svc__t">Configuração completa de domínio e hospedagem<small>Deixamos tudo apontado, seguro e funcionando.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(04)</span><span class="svc__t">Implementação no WordPress<small>Loja com página individual, carrinho e checkout.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(05)</span><span class="svc__t">Otimização de velocidade<small>Imagens, fontes e WordPress ajustados para carregar rápido.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(06)</span><span class="svc__t">Instalação do pixel na página<small>Pronto para rastrear e otimizar seus anúncios.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+        <li class="svc" data-svc><span class="mono">(07)</span><span class="svc__t">Backup de segurança<small>Sua loja protegida contra imprevistos.</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ESTRUTURA 9 DOBRAS ============ -->
+  <section class="structure light" id="estrutura">
+    <div class="light__tex" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="center-head">
+        <span class="pill pill--blue" data-reveal><span class="pill__dot"></span>Estrutura sugerida</span>
+        <h2 class="h-xl" data-split>Cerca de 9 dobras, <em>cada uma com um papel</em></h2>
+        <p class="muted" data-reveal>A estrutura final é definida a partir do seu briefing. Além da página principal, a loja conta com página individual de produto, carrinho e checkout.</p>
+      </div>
+      <ol class="folds">
+        <li class="fold" data-fold><span class="fold__n">01</span><div class="fold__wire"><i></i><i></i><b></b></div><h3>Hero</h3><p>Oferta principal e chamada para o catálogo.</p></li>
+        <li class="fold" data-fold><span class="fold__n">02</span><div class="fold__wire fold__wire--row"><b></b><b></b><b></b></div><h3>Mais vendidos</h3><p>Os perfumes campeões logo de cara.</p></li>
+        <li class="fold" data-fold><span class="fold__n">03</span><div class="fold__wire fold__wire--grid"><b></b><b></b><b></b><b></b><b></b><b></b></div><h3>Catálogo</h3><p>Os 90 a 100 produtos organizados por categoria.</p></li>
+        <li class="fold" data-fold><span class="fold__n">04</span><div class="fold__wire fold__wire--row"><s></s><s></s><s></s></div><h3>Diferenciais</h3><p>Por que comprar com você: originalidade, entrega, atendimento.</p></li>
+        <li class="fold" data-fold><span class="fold__n">05</span><div class="fold__wire fold__wire--split"><b></b><span><i></i><i></i><i></i></span></div><h3>Sobre a loja</h3><p>A sua história e a curadoria por trás de cada fragrância.</p></li>
+        <li class="fold" data-fold><span class="fold__n">06</span><div class="fold__wire fold__wire--row"><u></u><u></u><u></u></div><h3>Prova social</h3><p>Depoimentos e avaliações de clientes.</p></li>
+        <li class="fold" data-fold><span class="fold__n">07</span><div class="fold__wire fold__wire--steps"><s></s><em></em><s></s><em></em><s></s></div><h3>Como comprar</h3><p>Carrinho → checkout → atendimento no WhatsApp.</p></li>
+        <li class="fold" data-fold><span class="fold__n">08</span><div class="fold__wire fold__wire--list"><i></i><i></i><i></i><i></i></div><h3>Perguntas frequentes</h3><p>Entrega, pagamento, trocas e originalidade.</p></li>
+        <li class="fold" data-fold><span class="fold__n">09</span><div class="fold__wire"><i></i><b class="cta"></b></div><h3>CTA final + rodapé</h3><p>Última chamada e todos os seus contatos.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PRAZO ============ -->
+  <section class="timeline light" id="prazo">
+    <div class="light__tex" aria-hidden="true"></div>
+    <div class="wrap timeline__grid">
+      <div class="timeline__big">
+        <span class="kicker mono" data-reveal>(03) Prazo</span>
+        <p class="big-num" data-reveal><span data-count="5">0</span><em>dias úteis</em></p>
+        <p class="muted" data-reveal>Prazo de entrega de até 5 dias úteis, contado a partir do momento em que recebemos todo o material.</p>
+      </div>
+      <ol class="tl">
+        <li class="tl__item" data-tl><span class="tl__dot"></span><span class="mono">Início</span><h3>Você envia o material</h3><p>Fotos dos produtos + formulário de briefing que enviamos com tudo o que precisamos saber.</p></li>
+        <li class="tl__item" data-tl><span class="tl__dot"></span><span class="mono">Etapa 2</span><h3>Design &amp; copy</h3><p>Criamos o layout exclusivo e os textos estratégicos de cada seção.</p></li>
+        <li class="tl__item" data-tl><span class="tl__dot"></span><span class="mono">Etapa 3</span><h3>Aprovação</h3><p>Você revisa e aprova antes da implementação final.</p></li>
+        <li class="tl__item" data-tl><span class="tl__dot"></span><span class="mono">Entrega</span><h3>Loja no ar</h3><p>WordPress, domínio, velocidade, pixel e backup: tudo configurado e publicado.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ INVESTIMENTO ============ -->
+  <section class="pricing light" id="investimento">
+    <div class="light__tex" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="center-head">
+        <span class="pill pill--blue" data-reveal><span class="pill__dot"></span>Investimento</span>
+        <h2 class="h-xl" data-split>Vamos para o <em>mais importante</em></h2>
+        <p class="muted" data-reveal>Escolha a forma de pagamento para ver os detalhes:</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Forma de pagamento" data-reveal>
+        <span class="tabs__ink" aria-hidden="true"></span>
+        <button class="tab is-active" role="tab" aria-selected="true" data-plan="vista">À vista</button>
+        <button class="tab" role="tab" aria-selected="false" data-plan="cartao">Cartão de crédito</button>
+      </div>
+
+      <div class="price-card" id="priceCard" data-reveal>
+        <div class="price-card__tex" aria-hidden="true"></div>
+        <div class="price-card__glow" aria-hidden="true"></div>
+        <div class="price-card__in" id="priceBody"><!-- preenchido via JS --></div>
+      </div>
+
+      <div class="extra" data-reveal>
+        <span class="extra__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span>
+        <div>
+          <strong>Ainda não tem domínio e hospedagem?</strong>
+          <p>Sai em média <b>R$ 120 por ano</b> na Hostinger, pago diretamente a eles. A configuração completa já está inclusa no projeto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATEMENT ============ -->
+  <section class="statement dark">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="statement__text" data-words>Perfume se compra pelo desejo. <em>A sua loja vai despertar esse desejo em cada dobra.</em></p>
+      <p class="statement__sub muted" data-reveal>Design que valoriza o produto, texto que convence e um atendimento que fecha a venda no WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq light" id="condicoes">
+    <div class="light__tex" aria-hidden="true"></div>
+    <div class="wrap faq__grid">
+      <div>
+        <span class="kicker mono" data-reveal>(04) Condições</span>
+        <h2 class="h-xl" data-split>Perguntas <em>frequentes</em></h2>
+      </div>
+      <div class="acc">
+        <details class="acc__item" data-reveal open>
+          <summary><span>Como funciona o pagamento?</span><i aria-hidden="true"></i></summary>
+          <div class="acc__body"><p>À vista, o investimento é de R$ 997: 50% adiantado para iniciarmos e 50% depois que você aprovar o projeto. No cartão de crédito, o valor é de R$ 1.197.</p></div>
+        </details>
+        <details class="acc__item" data-reveal>
+          <summary><span>O que eu preciso enviar?</span><i aria-hidden="true"></i></summary>
+          <div class="acc__body"><p>As fotos dos produtos e o formulário de briefing que enviamos para você, com todas as informações necessárias para criarmos a loja.</p></div>
+        </details>
+        <details class="acc__item" data-reveal>
+          <summary><span>Qual é o prazo de entrega?</span><i aria-hidden="true"></i></summary>
+          <div class="acc__body"><p>Até 5 dias úteis, contados a partir do momento em que recebemos todo o material.</p></div>
+        </details>
+        <details class="acc__item" data-reveal>
+          <summary><span>Preciso já ter domínio e hospedagem?</span><i aria-hidden="true"></i></summary>
+          <div class="acc__body"><p>Não. Caso ainda não tenha, o custo é em média R$ 120 por ano na Hostinger (pago diretamente à Hostinger). Nós fazemos toda a configuração.</p></div>
+        </details>
+        <details class="acc__item" data-reveal>
+          <summary><span>Como o cliente finaliza a compra?</span><i aria-hidden="true"></i></summary>
+          <div class="acc__body"><p>Ele escolhe os perfumes, adiciona ao carrinho e preenche o checkout. Ao concluir, é direcionado para o seu WhatsApp com o pedido, para você seguir com a consultoria.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="final dark" id="fechar">
+    <div class="final__tex" aria-hidden="true"></div>
+    <div class="final__veil" aria-hidden="true"></div>
+    <div class="wrap final__in">
+      <span class="pill pill--soft" data-reveal><span class="pill__dot"></span><span><span data-client>Thiago</span>, vamos juntos?</span></span>
+      <h2 class="final__title" data-split>Vamos colocar a sua <em>perfumaria no ar?</em></h2>
+      <div class="final__actions" data-reveal>
+        <a class="btn btn--lime btn--lg" data-cta data-magnetic target="_blank" rel="noopener">
+          <span class="btn__fill" aria-hidden="true"></span>
+          <span class="btn__label"><span>Quero fechar o projeto</span></span>
+        </a>
+        <a class="btn-circle btn-circle--lime btn-circle--lg" data-cta data-magnetic target="_blank" rel="noopener" aria-label="Fechar o projeto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+    <footer class="footer wrap">
+      <img src="img/logo-zarion.png" alt="Zarion Mídia &amp; Marketing" width="520" height="110">
+      <span class="mono">Proposta comercial | 2026</span>
+      <span class="mono">© Zarion · Todos os direitos reservados</span>
+    </footer>
+  </section>
+</main>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" data-lenis-prevent>
+    <header class="modal__head">
+      <div>
+        <span class="mono modal__cat" id="modalCat"></span>
+        <h3 id="modalTitle"></h3>
+      </div>
+      <div class="modal__nav">
+        <button class="icon-btn" data-prev aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="icon-btn" data-next aria-label="Próxima"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button class="icon-btn icon-btn--close" data-close aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </header>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
